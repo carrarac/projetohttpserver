@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="projetohttpserver/projetohttpserver.vcxproj" Id="088d73a8-3f00-4728-8a17-dbf7fdfb37a6" />
+</Solution>
